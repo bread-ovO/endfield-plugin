@@ -492,6 +492,8 @@ maaend:
   task_list_item: "  {index}. {name}{label}{desc}"
   task_list_meta: "控制器：{controllers} | 资源：{resources}"
   task_list_exec_hint: "执行：:maa 执行 1 2 3（序号）或 :maa 执行 {task}（名称）"
+  task_list_help: "使用说明：:maa 教程 | 文档：{url}"
+  tutorial_url: "https://github.com/Entropy-Increase-Team/endfield-plugin/blob/main/MaaEnd教程.md"
   request_failed: "请求失败(code: {code})"
   task_dispatched: |-
     任务已下发 → {task}

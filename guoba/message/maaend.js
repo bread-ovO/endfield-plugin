@@ -395,4 +395,14 @@ export default [
     label: 'MaaEnd - 任务列表执行提示',
     component: 'Input',
   },
+  {
+    field: 'maaend.task_list_help',
+    label: 'MaaEnd - 任务列表说明入口',
+    component: 'Input',
+  },
+  {
+    field: 'maaend.tutorial_url',
+    label: 'MaaEnd - 教程文档链接',
+    component: 'Input',
+  },
 ]

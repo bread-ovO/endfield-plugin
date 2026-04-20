@@ -229,6 +229,26 @@ body {
   margin-left: 4px;
 }
 
+.hint-divider {
+  height: 1px;
+  background: rgba(99, 102, 241, 0.22);
+  margin: 4px 0 2px;
+}
+
+.hint-doc {
+  color: #312e81;
+  font-family: 'Consolas', 'Monaco', 'Menlo', monospace;
+  font-weight: bold;
+  margin-left: 4px;
+}
+
+.hint-link {
+  font-size: 0.68rem;
+  color: #4338ca;
+  line-height: 1.45;
+  word-break: break-all;
+}
+
 /* ========== 页脚 ========== */
 .footer {
   text-align: center;

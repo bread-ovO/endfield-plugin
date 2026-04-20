@@ -344,6 +344,8 @@ export class maaend extends plugin {
 
   /** 渲染任务列表图片（降级为纯文本） */
   async _renderTaskList(device, deviceIdx, tasks, controllers, resources) {
+    const tutorialUrl = getMessage('maaend.tutorial_url')
+    const tutorialHint = getMessage('maaend.task_list_help', { url: tutorialUrl })
     const taskList = tasks.map((t, i) => ({
       index: i + 1,
       name: t.name,
@@ -372,6 +374,8 @@ export class maaend extends plugin {
           resourceText: resources.join('、') || '—',
           deviceIdx,
           firstTaskName: tasks[0]?.name || 'daily',
+          tutorialCommand: ':maa 教程',
+          tutorialUrl,
           pluResPath,
           ...getCopyright()
         }
@@ -381,6 +385,7 @@ export class maaend extends plugin {
         })
         if (img) {
           await this.reply(img)
+          await this.reply(tutorialHint)
           return true
         }
       } catch (err) {
@@ -404,6 +409,7 @@ export class maaend extends plugin {
       resources: resources.join('、') || getMessage('common.placeholder')
     }))
     lines.push('', getMessage('maaend.task_list_exec_hint', { task: tasks[0]?.name || 'daily' }))
+    lines.push(tutorialHint)
     await this.reply(lines.join('\n'))
     return true
   }
